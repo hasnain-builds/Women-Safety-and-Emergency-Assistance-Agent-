@@ -108,15 +108,7 @@ Configuration and setup
 5. Configure the database and load verified emergency resource data.
 6. Connect the frontend to the authorized backend and agent interfaces.
 7. Test workflows with simulated emergencies and sandbox notification recipients.
-Example environment variable names (adapt to your implementation):
-IBM_CLOUD_API_KEY=
-WATSONX_ORCHESTRATE_URL=
-WATSONX_PROJECT_ID=
-GRANITE_MODEL_ID=
-DATABASE_URL=
-MAPS_API_KEY=
-NOTIFICATION_API_KEY=
-These are illustrative configuration names, not a verified SDK contract. Keep real credentials server-side and out of version control. Consult the relevant IBM service documentation for the actual authentication and deployment requirements.
+
 
 Exact installation commands, repository structure, and deployment steps should be added once the implementation is available.
 Privacy, Security and Responsible AI
@@ -129,6 +121,7 @@ Privacy, Security and Responsible AI
 - Distinguish notification delivery from actual emergency response.
 - Provide manual alternatives when integrations fail.
 - Use simulated emergencies during testing; do not contact real emergency services for demonstrations.
+  
 Testing Plan
 Scenario	Expected behaviour
 Emergency request	Prioritize immediate assistance options
@@ -138,6 +131,7 @@ Contact acknowledgement	Update status only after verified acknowledgement
 Missing or unverified resource	Clearly disclose uncertainty; do not fabricate details
 Location sharing revoked	Stop sharing and enforce revoked permissions
 External API unavailable	Offer manual alternatives and record the failure
+
 Future Scope
 - Voice-activated and hands-free emergency assistance.
 - Wearable and IoT device integration.
@@ -148,6 +142,7 @@ Future Scope
 - Specialized collaborating AI agents.
 - Authorized partnerships with government agencies, NGOs, hospitals, and educational institutions.
 - Privacy-preserving safety analytics.
+  
 Expected Impact
 SafeHer AI aims to improve access to emergency resources, reduce communication delays, simplify assistance coordination, and empower users to make informed safety decisions. These outcomes should be evaluated through usability testing and workflow reliability measurements before real-world deployment.
 Limitations and Disclaimer
@@ -156,6 +151,5 @@ Project Status
 Proposed hackathon prototype. Update this section with implemented features, screenshots, demo links, and known limitations before publishing.
 Team
 Create By Hasnain Sheikh
-License
-[Choose a license before distributing the project.]
+
 SafeHer AI — Moving from information-based safety to intelligent, action-oriented assistance.
